@@ -1,0 +1,8 @@
+# For Windows with Python 3.12-3.13 (recommended)
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.0.0
+
+# Note: If using Python 3.14 (alpha/beta), you may need to use:
+# numpy>=1.26.0 (when available as pre-built wheel)
+# or downgrade to Python 3.12 or 3.13
+
